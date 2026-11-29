@@ -1,15 +1,4 @@
-[DSPGO] Dazzling Shadow Power Generation Optimization  
-
-Full name: Dazzle Shadow Power Generation Optimization  
-
-Specifically optimized for Minecraft survival, Redstone circuits, building, and more  
-
-Makes Redstone construction and survival support easy and efficient  
-
-Suitable for survival, power generation, and beginner players
-
-
-【DSPGO】炫影生电优化
+#【DSPGO】炫影生电优化
 
 全称Dazzling Shadow Power Generation Optimization
 
@@ -19,6 +8,32 @@ Suitable for survival, power generation, and beginner players
 
 适合生存/生电/新手等玩家
 
-其他链接：
 
-https://dazzlingshadow.rth1.xyz
+地毯GUI【小键盘1】
+
+搬运【左Shift】
+
+打开地图【M】
+
+投影快捷键
+
+打开主菜单【小键盘9】
+
+执行操作【小键盘5】
+
+层位置上一层【小键盘8】
+
+层位置下一层【小键盘2】
+
+打印机快捷键
+
+工作开关【Caps Lock】
+
+轮换模式【小键盘4】
+
+TweaKeroo快捷键
+
+灵魂出窍【小键盘7】
+
+
+官网：https://dazzlingshadow.rth1.xyz
